@@ -1,4 +1,4 @@
-# 👋 Hi, we are Ayoub!
+# 👋 Hi, i'm Ayoub!
  
 💻 Full-Stack Developer | ⚡ PHP • React • MySQL  
  
@@ -10,7 +10,7 @@
 - 🌱 Currently improving my skills in **Full-Stack Development**
 - 🛠 Building **web apps** with **PHP, MySQL, and React**
 - 🎯 Goal: Contribute to open-source & collaborate on impactful projects
-- 🎮 Fun fact: I love exploring the lore behind **Soulsborne games**
+
  
 ---
  
